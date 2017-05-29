@@ -8,4 +8,4 @@ Welcome to the sim_iCLIP wiki!
 
 
 
-# Adding random noise from RNA-seq data
+## Adding random noise from RNA-seq data
