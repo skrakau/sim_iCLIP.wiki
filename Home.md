@@ -1,5 +1,9 @@
 Welcome to the sim_iCLIP wiki!
 
+In the following tutorial we will describe how to simulate iCLIP/eCLIP data starting from real RNA-seq data and _bona fide_ protein binding regions.
+Additionally, non-specific binding of background proteins can be simulated using published background binding regions and random noise from RNA-seq data.
+
+
 ## Simulation of target-specific iCLIP-seq data
 
 To simulate the data, we need real RNA-seq data, the corresponding reference sequence, and _bona fide_ binding regions for which we use PUM2 motif occurrences here:
