@@ -39,4 +39,4 @@ The parameter `-urc` causes the number of simulated crosslink sites within one b
 
 For a full list of user options, please type:
 
-    pureclip --help
+    sim_iclip --help
