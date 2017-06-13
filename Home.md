@@ -9,11 +9,12 @@ To simulate the data, we need real RNA-seq data, the corresponding reference seq
     wget -O ref.hg19.fa.gz https://www.encodeproject.org/files/female.hg19/@@download/female.hg19.fasta.gz 
     gunzip ref.hg19.fa.gz
     wget -O pum2_motif_matches.bed https://github.com/skrakau/PureCLIP_data/blob/master/pum2_motif_matches/fimo.thresh0.01.intersectTranscript.d100.bed
-Then we can call sim_iclip: 
+Then we run the simulation with: 
 
     sim_iclip -nt 10 -bam rna-seq.bam -bai rna-seq.bam.bai -ref ref.hg19.fa -bs pum2_motif_matches.bed -out sim_iCLIP.bam -urc -fld examples/normal_mean165_sd50_tp20.txt
    
-(Currently if no fixed fragment length is used for simulation, a file containing the fragment length distribution can be handed over with `-fld`)
+Currently, if no fixed fragment length is used for simulation, a file containing the fragment length distribution can be handed over with `-fld` (see examples/).
+The parameter `-urc` causes the number of simulated crosslink sites within one binding region to be drawn from a uniform distribution, instead of using a fixed number.
 
 ## Simulation iCLIP-seq data containing target-specific and background binding 
 [list of common background regions](https://github.com/phrh/BackCLIP/blob/master/CommonBackground/BackgroundTraining_19datasets.bed) ([[ Reyes-Herrera et al., 2015 | https://doi.org/10.1093/bioinformatics/btv442]])
