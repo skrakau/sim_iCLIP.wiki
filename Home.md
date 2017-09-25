@@ -12,7 +12,7 @@ To simulate the data, we need aligned RNA-seq data, the corresponding reference 
     samtools index rna-seq.bam
     wget -O ref.hg19.fa.gz https://www.encodeproject.org/files/female.hg19/@@download/female.hg19.fasta.gz 
     gunzip ref.hg19.fa.gz
-    wget -O pum2_motif_matches.bed https://github.com/skrakau/PureCLIP_data/blob/master/pum2_motif_matches/fimo.thresh0.01.intersectTranscript.d100.bed
+    wget -O pum2_motif_matches.bed https://raw.githubusercontent.com/skrakau/PureCLIP_data/master/pum2_motif_matches/fimo.thresh0.01.intersectTranscript.d100.bed
 Then we run the simulation with: 
 
     sim_iclip -nt 10 -bam rna-seq.bam -bai rna-seq.bam.bai -ref ref.hg19.fa -bs pum2_motif_matches.bed -urc -fld examples/normal_mean165_sd50_tp20.txt -out sim_iCLIP.bam
