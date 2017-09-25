@@ -9,7 +9,7 @@ Additionally, non-specific binding of background proteins can be simulated using
 To simulate the data, we need aligned RNA-seq data, the corresponding reference sequence, and _bona fide_ binding regions for which we use PUM2 motif occurrences here:
 
     wget -O rna-seq.bam https://www.encodeproject.org/files/ENCFF000HGE/@@download/ENCFF000HGE.bam
-    samtools view -hb -f 66 rna-seq.bam -o rna-seq.R1.bam
+    samtools view -hb -f 66 rna-seq.bam -o rna-seq.R1.bam    # only use first read
     samtools index rna-seq.R1.bam
     wget -O ref.hg19.fa.gz https://www.encodeproject.org/files/female.hg19/@@download/female.hg19.fasta.gz 
     gunzip ref.hg19.fa.gz
