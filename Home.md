@@ -46,4 +46,4 @@ For a full list of user options, please type:
 
     sim_iclip --help
 
-Examples can be found [here](https://github.com/skrakau/sim_iCLIP/wiki/Simulation-settings---expamples).
+Examples can be found [here](https://github.com/skrakau/sim_iCLIP/wiki/Examples-and-effects-of-different-simulation-settings).
