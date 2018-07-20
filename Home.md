@@ -12,7 +12,7 @@ To simulate the data, we use aligned total RNA-seq data from ENCODE ([ENCSR885DV
     wget -O rna-seq.rep2.bam https://www.encodeproject.org/files/ENCFF726SMY/@@download/ENCFF726SMY.bam
     samtools merge -f rna-seq.bam rna-seq.rep1.bam rna-seq.rep2.bam
 
-    samtools view -hb -f 630 rna-seq.bam -o rna-seq.R2.bam    # only use second read
+    samtools view -hb -f 130 rna-seq.bam -o rna-seq.R2.bam    # only use second read
     samtools index rna-seq.R2.bam
     wget -O ref.hg19.fa.gz https://www.encodeproject.org/files/female.hg19/@@download/female.hg19.fasta.gz 
     gunzip ref.hg19.fa.gz
